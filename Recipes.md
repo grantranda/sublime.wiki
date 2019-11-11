@@ -28,11 +28,11 @@
 ## Yedoensis Fence Gate
 ![Yedoensis Fence Gate](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/fence_gate_yedoensis.png)
 
-## Iridium
-![Iridium](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/iridium.png)
-
 ## Iridium Block
 ![Iridium Block](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/iridium_block.png)
+
+## Iridium
+![Iridium](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/iridium.png)
 
 ## Iridium Rod
 ![Iridium Rod](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/iridium_rod.png)
@@ -63,6 +63,43 @@
 
 ## Iridium Boots
 ![Iridium Boots](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/iridium_boots.png)
+
+
+## Tungsten Block
+![Tungsten Block](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/tungsten_block.png)
+
+## Tungsten Ingot
+![Tungsten](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/tungsten_ingot.png)
+
+## Tungsten Rod
+![Tungsten Rod](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/tungsten_rod.png)
+
+## Tungsten Pickaxe
+![Tungsten Pickaxe](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/tungsten_pickaxe.png)
+
+## Tungsten Axe
+![Tungsten Axe](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/tungsten_axe.png)
+
+## Tungsten Shovel
+![Tungsten Shovel](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/tungsten_shovel.png)
+
+## Tungsten Hoe
+![Tungsten Hoe](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/tungsten_hoe.png)
+
+## Tungsten Sword
+![Tungsten Sword](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/tungsten_sword.png)
+
+## Tungsten Helmet
+![Tungsten Helmet](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/tungsten_helmet.png)
+
+## Tungsten Chestplate
+![Tungsten Chestplate](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/tungsten_chestplate.png)
+
+## Tungsten Leggings
+![Tungsten Leggings](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/tungsten_leggings.png)
+
+## Tungsten Boots
+![Tungsten Boots](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/tungsten_boots.png)
 
 ## 
 ![]()
