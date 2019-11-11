@@ -1,1 +1,1 @@
-This is the Sublime wiki. Information about blocks, items, and crafting recipes can be found here.
+This is the Sublime wiki. Information about item materials, tile entities, and crafting recipes can be found here.
