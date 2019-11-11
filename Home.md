@@ -1,0 +1,1 @@
+This is the Sublime wiki. Information about blocks, items, and crafting recipes can be found here.
