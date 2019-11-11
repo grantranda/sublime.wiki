@@ -1,6 +1,3 @@
-## Cyan Dye from Eterisk
-![Cyan Dye from Eterisk](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/cyan_dye_from_eterisk.png)
-
 ## Bloodless Elm Planks
 ![Bloodless Elm Planks](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/planks_bloodless_elm.png)
 
@@ -19,23 +16,41 @@
 ## Bloodless Elm Door
 ![Bloodless Elm Door](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/door_bloodless_elm.png)
 
-## Hanami Door
-![Hanami Door](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/door_hanami.png)
+## Hanami Planks
+![Hanami Planks](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/planks_hanami.png)
 
-## Yedoensis Door
-![Yedoensis Door](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/door_yedoensis.png)
+## Hanami Stairs
+![Hanami Stairs](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/stairs_hanami.png)
+
+## Hanami Slab
+![Hanami Slab](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/slab_hanami.png)
 
 ## Hanami Fence
 ![Hanami Fence](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/fence_hanami.png)
 
-## Yedoensis Fence
-![Yedoensis Fence](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/fence_yedoensis.png)
-
 ## Hanami Fence Gate
 ![Hanami Fence Gate](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/fence_gate_hanami.png)
 
+## Hanami Door
+![Hanami Door](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/door_hanami.png)
+
+## Yedoensis Planks
+![Yedoensis Planks](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/planks_yedoensis.png)
+
+## Yedoensis Stairs
+![Yedoensis Stairs](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/stairs_yedoensis.png)
+
+## Yedoensis Slab
+![Yedoensis Slab](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/slab_yedoensis.png)
+
+## Yedoensis Fence
+![Yedoensis Fence](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/fence_yedoensis.png)
+
 ## Yedoensis Fence Gate
 ![Yedoensis Fence Gate](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/fence_gate_yedoensis.png)
+
+## Yedoensis Door
+![Yedoensis Door](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/door_yedoensis.png)
 
 ## Iridium Block
 ![Iridium Block](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/iridium_block.png)
@@ -109,6 +124,9 @@
 ## Tungsten Boots
 ![Tungsten Boots](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/tungsten_boots.png)
 
+## Tungsten Furnace
+![Tungsten Furnace](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/tungsten_furnace.png)
+
 ## Niobium Block
 ![Niobium Block](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/niobium_block.png)
 
@@ -142,11 +160,17 @@
 ## Niobium Boots
 ![Niobium Boots](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/niobium_boots.png)
 
-## 
-![]()
+## Niobium Chest
+![Niobium Chest](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/niobium_chest.png)
 
-## 
-![]()
+## Thatch
+![Thatch](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/thatch.png)
 
-## 
-![]()
+## Cyan Dye from Eterisk
+![Cyan Dye from Eterisk](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/cyan_dye_from_eterisk.png)
+
+## Pink Dye from Astrantia
+![Pink Dye from Astrantia](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/pink_dye_from_astrantia.png)
+
+## Orange Dye from Chrysanthemum
+![Orange Dye from Chrysanthemum](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/orange_dye_from_chrysanthemum.png)
