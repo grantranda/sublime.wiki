@@ -19,14 +19,14 @@
 ## Yedoensis Fence
 ![Yedoensis Fence](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/fence_yedoensis.png)
 
-## 
-![]()
+## Bloodless Elm Fence Gate
+![Bloodless Elm Fence Gate](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/fence_gate_bloodless_elm.png)
 
-## 
-![]()
+## Hanami Fence Gate
+![Hanami Fence Gate](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/fence_gate_hanami.png)
 
-## 
-![]()
+## Yedoensis Fence Gate
+![Yedoensis Fence Gate](https://github.com/GrantRanda/Sublime/blob/master/images/recipes/fence_gate_yedoensis.png)
 
 ## 
 ![]()
