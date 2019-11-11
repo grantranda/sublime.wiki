@@ -1,3 +1,3 @@
 ## Bloodless Elm Log
 
-![Bloodless Elm Log](src/main/resources/assets/sublime/textures/blocks/log_bloodless_elm.png)
+![Bloodless Elm Log](Sublime/src/main/resources/assets/sublime/textures/blocks/log_bloodless_elm.png)
