@@ -1,13 +1,13 @@
 ## Iridium
 * Harvest Level: Diamond
 * Durability: 1360
-* Efficiency: 13.0
+* Efficiency: 14.0
 * Damage: 3.5
 
 ## Tungsten
 * Harvest Level: Iron
 * Durability: 912
-* Efficiency: 9.0
+* Efficiency: 8.0
 * Damage: 3.0
 
 ## Niobium
